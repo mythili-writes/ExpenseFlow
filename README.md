@@ -209,6 +209,43 @@ Refer to [CODEZERO_USAGE.md](CODEZERO_USAGE.md) for details about AI-assisted de
 - Expanded automated testing.
 - Additional financial insights and reporting.
 
+---
+
+## Application Screenshots
+
+### 1. Dashboard
+![ExpenseFlow Dashboard](screenshots/dashboard.png)
+
+Displays the user's financial overview, including total balance, income, expenses, and recent financial activity.
+
+### 2. Budget Management
+![ExpenseFlow Budget Management](screenshots/budget.png)
+
+Shows budget creation, allocated amounts, spending progress, and remaining budget for different categories.
+
+### 3. Transaction Management
+![ExpenseFlow Transactions](screenshots/transaction.png)
+
+Displays the transaction management interface for viewing and managing income and expense records.
+
+### 4. Transaction History
+![ExpenseFlow Transaction History](screenshots/transaction_history.png)
+
+Provides a detailed history of recorded transactions with their dates, categories, amounts, and transaction types.
+
+### 5. Financial Analytics
+![ExpenseFlow Analytics](screenshots/analytics.png)
+
+Presents financial analytics and spending insights to help users understand their financial activity.
+
+### 6. Analytics Charts and Visualizations
+![ExpenseFlow Analytics Charts](screenshots/visuals.png)
+
+Displays graphical representations of income, expenses, and category-wise spending through interactive charts.
+
+---
+
+
 ## Developer
 
 **Mythili R**
