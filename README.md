@@ -255,6 +255,6 @@ GitHub: [mythili-writes](https://github.com/mythili-writes)
 ---
 
 <p align="center">
-&#x20; \<strong>ExpenseFlow\</strong>\<br/>
+&#x20; <strong>ExpenseFlow</strong><br/>
 &#x20; Organize Your Expenses. Understand Your Finances.
 </p>
