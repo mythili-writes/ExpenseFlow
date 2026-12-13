@@ -1,6 +1,6 @@
 # ExpenseFlow – Personal Expense Management System
 
-\<p align="center">   A MERN Stack Application for Smarter Personal Finance Management \</p>
+<p align="center">   A MERN Stack Application for Smarter Personal Finance Management </p>
 
 ---
 
@@ -254,7 +254,7 @@ GitHub: [mythili-writes](https://github.com/mythili-writes)
 
 ---
 
-\<p align="center">
+<p align="center">
 &#x20; \<strong>ExpenseFlow\</strong>\<br/>
 &#x20; Organize Your Expenses. Understand Your Finances.
-\</p>
+</p>
